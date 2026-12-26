@@ -18,9 +18,18 @@ const App = () => {
   const handleDelete=(index)=>{
     setField(prev=>prev.filter((ele,i)=>i!==index));
   }
+
+  function handleSubmit(e){
+    e.preventDefault();
+    const data=new FormData(e.target);
+    
+    const res = Object.fromEntries(data);
+    console.log(res)
+
+  }
   return (
     <div>
-      <form>
+      <form onSubmit={handleSubmit}>
 
         {
 
