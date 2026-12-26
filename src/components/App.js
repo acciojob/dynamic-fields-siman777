@@ -15,7 +15,7 @@ const App = () => {
     }])
   }
 
-  function handleDelete(index){
+  const handleDelete=(index)=>{
     setField(prev=>prev.filter((ele,i)=>i!==index));
   }
   return (
@@ -28,7 +28,7 @@ const App = () => {
             <div key={index}>
               <input type="text" name="name" placeholder="name" />
               <input type="number" name="age" placeholder="age" />
-              <button type="button" onClick={handleDelete(index)}>Remove</button>
+              <button type="button" onClick={()=>handleDelete(index)}>Remove</button>
             </div>
           )
           )
